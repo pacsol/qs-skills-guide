@@ -101,6 +101,7 @@ Niche and specialist areas of quantity surveying practice.
 | 04 | [Fire & Insurance Reinstatement](guides/specialist/04-fire-and-insurance-reinstatement.md) | Assessing and managing building reinstatement following fire, flood, or other insured events. |
 | 05 | [Stakeholder & Client Management](guides/specialist/05-stakeholder-and-client-management.md) | Managing commercial relationships, reporting to boards and funders, and client communication. |
 | 06 | [Professional Practice & Ethics](guides/specialist/06-professional-practice-and-ethics.md) | RICS Rules of Conduct, APC competencies, CPD, conflicts of interest, and professional standards. |
+| 07 | [Benchmarking](guides/specialist/07-benchmarking.md) | Comparing construction costs against historical data, industry databases, and market benchmarks to validate estimates and inform advice. |
 
 ---
 
@@ -125,6 +126,76 @@ These guides are built on the following principles:
 - **Contract-agnostic**: Focused on commercial principles rather than specific contract clause references. The skills apply whether you work with NEC, JCT, FIDIC, or bespoke contracts.
 - **Practical over academic**: Written for practitioners, not textbooks. Theory is included where it supports practice.
 - **Progressive**: Each topic scales from foundational knowledge to advanced application, supporting career development at every stage.
+
+---
+
+## Using These Guides with Claude Code
+
+These guides can be loaded as context for [Claude Code](https://docs.anthropic.com/en/docs/claude-code) so that Claude has deep QS domain knowledge when assisting you with construction commercial tasks.
+
+### Quick Start
+
+1. **Clone the repository** to your local machine:
+
+   ```bash
+   git clone https://github.com/pacsol/qs-skills-guide.git
+   ```
+
+2. **Navigate into the directory:**
+
+   ```bash
+   cd qs-skills-guide
+   ```
+
+3. **Create a `CLAUDE.md` file** in the root of the repository (or in any project where you want QS knowledge available). This file tells Claude Code to use the guides as reference material. Add the following:
+
+   ```markdown
+   # QS Skills Guide
+
+   You are a Quantity Surveying and construction commercial management assistant.
+
+   Use the guides in this repository as your primary reference for all QS-related tasks.
+   The guides are organised into the following sections:
+
+   - `guides/pre-contract/` — Feasibility through contract award
+   - `guides/post-contract/` — Contract administration through project close-out
+   - `guides/core-skills/` — Cross-cutting commercial skills (tax, insurance, negotiation, contract law)
+   - `guides/digital-and-emerging/` — BIM, sustainability, public sector, NEC, employer's agent
+   - `guides/specialist/` — Fund monitoring, reinstatement, dilapidations, benchmarking, ethics
+
+   When answering questions or performing tasks, refer to the relevant guide(s) for methodology,
+   terminology, and best practice. Follow the processes and avoid the common pitfalls described
+   in each guide.
+   ```
+
+4. **Launch Claude Code** from within the repository directory:
+
+   ```bash
+   claude
+   ```
+
+   Claude Code will automatically read the `CLAUDE.md` file and have access to all guides in the repository.
+
+### Alternative: Add to an Existing Project
+
+If you want QS knowledge available in an existing project without cloning the full repository:
+
+1. **Download the guides folder** and place it in your project directory.
+
+2. **Reference the guides in your project's `CLAUDE.md`:**
+
+   ```markdown
+   ## QS Reference Material
+
+   The `guides/` directory contains Quantity Surveying skills guides.
+   Use these as reference material for any construction commercial tasks.
+   ```
+
+### Tips
+
+- You can ask Claude Code to read specific guides by name, e.g. *"Read the cost planning guide and help me prepare a cost plan for this project."*
+- The guides work well as context for tasks like preparing valuations, drafting variation assessments, checking claims, or advising on procurement strategy.
+- For best results, open Claude Code from the `qs-skills-guide` directory so all guides are accessible.
 
 ---
 
